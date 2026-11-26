@@ -4,8 +4,7 @@ Personal website, hosted free on GitHub Pages.
 
 ## Files
 - `index.html` — the page
-- `style.css` — styles (light/dark follows system setting)
-- `cv.pdf` — downloadable CV
+- `style.css` — styles (dark theme)
 - `.nojekyll` — tells Pages to serve files as-is
 
 ## Preview locally
